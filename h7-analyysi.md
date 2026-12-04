@@ -56,12 +56,29 @@ Jos käyttää URH:ta, pitää muistaa `info`, kohdasta vahtaa näytteenottotaaj
 
 rtl:ssä pitää syöttää rtl_433 ja tämän jälkeen tiedostonimi.
 
+## analysointi
+
+Käytin tehtävässä Merbanan githubia, josta löytyi valmiita testejä. Latasin ensimmäikseksi Githubista tämän tiedoston. Tiedosto on siis Citroenin autosta, ja tässä on käytetty TPMS sovellusta, joka mittaa renkaidenpainetta sekä lämpötiloja. Se antaa myös hälytyksiä näistä, jos se poikkeaa normaalitilasta.
+
+<img width="902" height="272" alt="kuva" src="https://github.com/user-attachments/assets/7ef953fe-1f4d-49ff-9e21-622df8d94d75" />
+
+Tämän jälkeen käytin komentoa `rtl_433 -r gfile001.cu8`, jolla sain tiedoston auki.
+
+<img width="720" height="378" alt="kuva" src="https://github.com/user-attachments/assets/4aa153df-7a14-4b70-911c-065b052f9aab" />
+
+- Type: TPMS tarkistaa renkaiden painetta, ja antaa näistä varoituksia, jos niissä on jotain poikkeavaa. (Rengas365)
+- Temperature: kertoo lämpötilasta eli 23 celciusta
+- Pressure: Renkaan paineesta 289kpa (tämä on kilopascaleja, joka on baareissa 2,89bar)
+- Integrity: checksum käyttää tarkistusalgoritmiä, joka varmistaa tiedon eheyden. Jos tieto on muuttunut lähetyksen aikana --> tietoa on täten peukaloitu (geekforgeeks 2024)
+
+Tiivistettynä tässä on kolme näytettä, ja renkaiden paine on (2,89 kpa) sekä lämpötila (23 celciusta) on pysynyt samana. Muutoksia näin lyhyessä ajassa ei ole tullut ollenkaan.
 
 
 
 
 
 ## Lähteet
+- Geek for geeks 2024. Understanding Checksum Algorithm for Data Integrity. Luettavissa: https://www.geeksforgeeks.org/system-design/understanding-checksum-algorithm-for-data-integrity/. Luettu: 4.12.2026
 - Garg, M. 2026. TLS 1.3 — Inside the Handshake, Byte by Byte . Luettavissa: https://ringsafe.in/academy-tls13-handshake/. Luettu: 3.12.2026.
 - Wil 2025. Top 10 Wireshark Filters Every Beginner Should Know . Luettavissa: https://wininlifeacademy.com/blog/top-10-wireshark-filters/. Luettu: 3.12.2026.
 - Karvinen 2026. Wireshark - getting started. Luettavissa: https://terokarvinen.com/wireshark-getting-started/. Luettu: 3.12.2026.

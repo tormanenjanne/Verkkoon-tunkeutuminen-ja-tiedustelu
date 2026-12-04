@@ -69,7 +69,7 @@ Tämän jälkeen käytin komentoa `rtl_433 -r gfile001.cu8`, jolla sain tiedosto
 - Type: TPMS tarkistaa renkaiden painetta, ja antaa näistä varoituksia, jos niissä on jotain poikkeavaa. (Rengas365)
 - Temperature: kertoo lämpötilasta eli 23 celciusta
 - Pressure: Renkaan paineesta 289kpa (tämä on kilopascaleja, joka on baareissa 2,89bar)
-- Integrity: checksum käyttää tarkistusalgoritmiä, joka varmistaa tiedon eheyden. Jos tieto on muuttunut lähetyksen aikana --> tietoa on täten peukaloitu (geekforgeeks 2024)
+- Integrity: checksum käyttää tarkistusalgoritmiä, joka varmistaa tiedon eheyden. Jos tieto on muuttunut lähetyksen aikana (geekforgeeks 2024)
 
 Tiivistettynä tässä on kolme näytettä, ja renkaiden paine on (2,89 kpa) sekä lämpötila (23 celciusta) on pysynyt samana. Muutoksia näin lyhyessä ajassa ei ole tullut ollenkaan.
 

@@ -81,6 +81,7 @@ Tiivistettynä tässä on kolme näytettä, ja renkaiden paine on (2,89 kpa) sek
 - Geek for geeks 2024. Understanding Checksum Algorithm for Data Integrity. Luettavissa: https://www.geeksforgeeks.org/system-design/understanding-checksum-algorithm-for-data-integrity/. Luettu: 4.12.2026
 - Garg, M. 2026. TLS 1.3 — Inside the Handshake, Byte by Byte . Luettavissa: https://ringsafe.in/academy-tls13-handshake/. Luettu: 3.12.2026.
 - Wil 2025. Top 10 Wireshark Filters Every Beginner Should Know . Luettavissa: https://wininlifeacademy.com/blog/top-10-wireshark-filters/. Luettu: 3.12.2026.
+- Merbanan s.a. rtl_433. Luettavissa: https://github.com/merbanan/rtl_433. Luettu: 4.12.2026
 - Karvinen 2026. Wireshark - getting started. Luettavissa: https://terokarvinen.com/wireshark-getting-started/. Luettu: 3.12.2026.
 - Iso-Anttila, L. s.a. Verkkoon tunkeutuminen ja tiedustelu -opintojakson esitysmateriaali Moodlessa. Haaga-Helia ammattikorkeakoulu. Luettu: 4.12.2026.
 - Wireshark. 7.2 Following Protocol Streams. Luettavissa: https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html. Luettu: 3.12.2026.

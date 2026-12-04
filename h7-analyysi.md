@@ -56,7 +56,7 @@ Jos käyttää URH:ta, pitää muistaa `info`, kohdasta vahtaa näytteenottotaaj
 
 rtl:ssä pitää syöttää rtl_433 ja tämän jälkeen tiedostonimi.
 
-## analysointi
+## Analysoi signaali. Etsi verkosta, tuota tai nauhoita esimerkkisignaali. Analysoi se valitsemallasi työkalulla.
 
 Käytin tehtävässä Merbanan githubia, josta löytyi valmiita testejä. Latasin ensimmäikseksi Githubista tämän tiedoston. Tiedosto on siis Citroenin autosta, ja tässä on käytetty TPMS sovellusta, joka mittaa renkaidenpainetta sekä lämpötiloja. Se antaa myös hälytyksiä näistä, jos se poikkeaa normaalitilasta.
 

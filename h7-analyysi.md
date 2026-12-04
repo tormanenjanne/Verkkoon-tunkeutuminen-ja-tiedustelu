@@ -84,5 +84,6 @@ Tiivistettynä tässä on kolme näytettä, ja renkaiden paine on (2,89 kpa) sek
 - Merbanan s.a. rtl_433. Luettavissa: https://github.com/merbanan/rtl_433. Luettu: 4.12.2026
 - Karvinen 2026. Wireshark - getting started. Luettavissa: https://terokarvinen.com/wireshark-getting-started/. Luettu: 3.12.2026.
 - Iso-Anttila, L. s.a. Verkkoon tunkeutuminen ja tiedustelu -opintojakson esitysmateriaali Moodlessa. Haaga-Helia ammattikorkeakoulu. Luettu: 4.12.2026.
+- Rengas365. Mikä on TPMS ja miten se toimii? . Luettavissa: https://www.rengas365.fi/blogi/361/mika-on-tpms-ja-miten-se-toimii. Luettu: 4.12.2026
 - Wireshark. 7.2 Following Protocol Streams. Luettavissa: https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html. Luettu: 3.12.2026.
 - Törmänen, J. 2026. h3 aaltoja harjaamassa. Luettavissa: https://github.com/tormanenjanne/Verkkoon-tunkeutuminen-ja-tiedustelu/blob/main/h3%20aaltoja%20harjaamassa.md. Luettu: 4.12.2026.

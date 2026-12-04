@@ -29,15 +29,15 @@ sudo airmon-ng start wlan0
 Kuuntelu onnistuu komennolla
 
 ```markdown
- sudo airodump-ng wlan0mon -w scan --manufacture
+ sudo airodump-ng wlan0mon -w scan --manufacturer
 ```
 
 ja tässä voidaan myös käyttää -c, jos haluaa tietyn kanavan tai --wps, jos haluaa wps-tietoja
-BSSID = wlan mac-osoite
-ESSID = langattoman verkon nimi
-STATION = asiakkaan mac-osoite
+- BSSID = wlan mac-osoite
+- ESSID = langattoman verkon nimi
+- STATION = asiakkaan mac-osoite
 
-automaattisesti purkaminen WEP:ssä toimii näin
+Automaattisesti purkaminen WEP:ssä toimii näin
 
 ```markdown
 airmon-ng check kill
@@ -65,5 +65,6 @@ rtl:ssä pitää syöttää rtl_433 ja tämän jälkeen tiedostonimi.
 - Garg, M. 2026. TLS 1.3 — Inside the Handshake, Byte by Byte . Luettavissa: https://ringsafe.in/academy-tls13-handshake/. Luettu: 3.12.2026.
 - Wil 2025. Top 10 Wireshark Filters Every Beginner Should Know . Luettavissa: https://wininlifeacademy.com/blog/top-10-wireshark-filters/. Luettu: 3.12.2026.
 - Karvinen 2026. Wireshark - getting started. Luettavissa: https://terokarvinen.com/wireshark-getting-started/. Luettu: 3.12.2026.
+- Iso-Anttila, L. s.a. Verkkoon tunkeutuminen ja tiedustelu -opintojakson esitysmateriaali Moodlessa. Haaga-Helia ammattikorkeakoulu. Luettu: 4.12.2026.
 - Wireshark. 7.2 Following Protocol Streams. Luettavissa: https://www.wireshark.org/docs/wsug_html_chunked/ChAdvFollowStreamSection.html. Luettu: 3.12.2026.
 - Törmänen, J. 2026. h3 aaltoja harjaamassa. Luettavissa: https://github.com/tormanenjanne/Verkkoon-tunkeutuminen-ja-tiedustelu/blob/main/h3%20aaltoja%20harjaamassa.md. Luettu: 4.12.2026.
